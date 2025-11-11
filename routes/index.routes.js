@@ -1,8 +1,7 @@
-import ejemplo from './ejemplo.routes.js';
-import { Router } from 'express'; 
-const indexRoutes = Router();
+import { Router } from 'express';
+import mangaRoutes from './manga.routes.js';
 
-indexRoutes.use('/ejemplo', ejemplo);
+const router = Router();
+router.use('/mangas', mangaRoutes);
 
-
-export default indexRoutes;
+export default router;
