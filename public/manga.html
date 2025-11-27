@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mangas Disponibles</title>
+  <link rel="stylesheet" href="css/manga.css" />
+</head>
+<body>
+  <!-- 🧭 HEADER -->
+  <header class="header">
+    <h1>Mangas Disponibles</h1>
+    <div class="header-buttons">
+      <button id="btnAddManga">Agregar Manga</button>
+      <!-- Botón fijo para volver al inicio -->
+      <a href="index.html" class="btn-home">Inicio</a>
+    </div>
+  </header>
+
+  <!-- 📚 CONTENIDO PRINCIPAL -->
+  <main>
+    <div id="mangaGrid" class="grid-container">
+      <!-- Aquí se llenan los mangas dinámicamente -->
+    </div>
+  </main>
+
+  <!-- 📝 MODAL AGREGAR/EDITAR -->
+  <div id="mangaModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="modalTitle">Agregar Manga</h2>
+      <form id="mangaForm">
+        <input type="hidden" id="mangaId" />
+        
+        <label>Título:
+          <input type="text" id="titulo" required />
+        </label>
+        
+        <label>Autor:
+          <input type="text" id="autor" required />
+        </label>
+        
+        <label>Género (separar con comas):
+          <input type="text" id="genero" required />
+        </label>
+        
+        <label>Volúmenes:
+          <input type="number" id="volumenes" required />
+        </label>
+        
+        <label>Precio:
+          <input type="number" id="precio" required />
+        </label>
+        
+        <label>Stock:
+          <input type="number" id="stock" required />
+        </label>
+        
+        <label>Imagen (URL):
+          <input type="text" id="imagen" />
+        </label>
+        
+        <label>Descripción:
+          <textarea id="descripcion"></textarea>
+        </label>
+        
+        <button type="submit">Guardar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 🔎 MODAL DETALLE -->
+  <div id="detalleModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div id="detalleContent">
+        <!-- Se llenará con los datos del manga -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 📜 SCRIPT PRINCIPAL -->
+  <script src="js/metodos.js"></script>
+</body>
+</html>

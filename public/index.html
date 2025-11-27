@@ -1,3 +1,38 @@
-<!--error 404 -->
-<h2>Error página no encontrada</h2>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MangaTOP</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
 
+  <!-- 🧭 NAVBAR -->
+  <header class="navbar">
+    <div class="logo">MangaTOP</div>
+    <nav class="nav-links">
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="./manga.html">Catálogo</a></li>
+        <li><a href="./manga.html">Ofertas</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 🎞️ CARRUSEL DE MANGAS -->
+  <section class="carrusel-container">
+    <button id="prevBtn" class="btn-carrusel">❮</button>
+
+    <div id="carrusel" class="carrusel">
+      <!-- Los mangas se insertan dinámicamente desde JS -->
+    </div>
+
+    <button id="nextBtn" class="btn-carrusel">❯</button>
+  </section>
+
+  <!-- 📜 SCRIPT PRINCIPAL -->
+  <script src="./js/manga.js"></script>
+</body>
+</html>
